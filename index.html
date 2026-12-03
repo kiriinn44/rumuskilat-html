@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1E293B">
+  <title>RumusKilat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+    <aside class="sidebar" id="sidebar" aria-label="Navigasi utama">
+      <div class="sidebar-heading">
+        <div>
+          <h1>RumusKilat ⚡</h1>
+          <p>Pilih fitur untuk mulai</p>
+        </div>
+        <button class="collapse-button" id="collapseSidebar" type="button" aria-label="Ciutkan sidebar" title="Ciutkan sidebar">&lt;</button>
+      </div>
+      <nav class="navigation">
+        <button class="nav-home nav-item" type="button" data-page="Beranda">🏠 Beranda</button>
+
+        <section class="nav-group open" data-group="cabang">
+          <button class="group-toggle" type="button" aria-expanded="true">
+            <span>CABANG</span><span class="chevron" aria-hidden="true">&gt;</span>
+          </button>
+          <div class="group-content">
+            <p class="group-caption">Belajar matematika</p>
+            <button class="nav-item" type="button" data-page="Aritmatika">Aritmatika</button>
+            <button class="nav-item" type="button" data-page="Geometri">Geometri</button>
+          </div>
+        </section>
+
+        <section class="nav-group" data-group="perkakas">
+          <button class="group-toggle" type="button" aria-expanded="false">
+            <span>PERKAKAS</span><span class="chevron" aria-hidden="true">&gt;</span>
+          </button>
+          <div class="group-content">
+            <p class="group-caption">Alat bantu harian</p>
+            <button class="nav-item" type="button" data-page="Konverter Satuan">Konverter Satuan</button>
+            <button class="nav-item" type="button" data-page="Konverter Uang">Konverter Uang</button>
+            <button class="nav-item" type="button" data-page="Kalkulator Diskon">Kalkulator Diskon</button>
+            <button class="nav-item" type="button" data-page="Hitung Nilai">Hitung Nilai</button>
+          </div>
+        </section>
+      </nav>
+    </aside>
+    <div class="sidebar-resizer" id="sidebarResizer" role="separator" aria-label="Ubah lebar sidebar" aria-orientation="vertical"></div>
+    <button class="expand-button" id="expandSidebar" type="button" aria-label="Buka sidebar" title="Buka sidebar" hidden>&gt;</button>
+    <main class="main-content" id="mainContent" tabindex="-1">
+      <div class="page-container" id="pageContainer"></div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
